@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MediGuard | Medical Profile</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="patient.css">
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+<a class="brand" href="patient dashboard.html"><i class="bi bi-shield-plus"></i> MediGuard</a>
+<span class="role">PATIENT</span>
+<nav class="nav">
+<a href="patient dashboard.html"><i class="bi bi-house"></i> Overview</a>
+<a class="active" href="patient medical-profile.html"><i class="bi bi-person"></i> Medical Profile</a>
+<a href="patient medications.html"><i class="bi bi-capsule"></i> My Medications</a>
+<a href="patient schedule.html"><i class="bi bi-clock"></i> Dose Schedule</a>
+<a href="patient notifications.html"><i class="bi bi-bell"></i> Notifications <b class="badge">2</b></a>
+</nav>
+<div class="sidebar-bottom"><div class="privacy"><i class="bi bi-shield-check"></i><div><strong>Your privacy matters</strong><p>Only approved people can access your information.</p></div></div><a href="#" class="signout"><i class="bi bi-box-arrow-left"></i> Sign out</a><div class="sidebar-art"><i class="bi bi-flower1"></i><i class="bi bi-plus-lg"></i></div></div>
+</aside>
+<main class="main">
+<header class="topbar"><button class="menu-toggle"><i class="bi bi-list"></i></button><div class="top-user"><i class="bi bi-bell"></i><span class="avatar">MH</span><strong>Mousa Hassan</strong></div></header>
+
+<section class="hero">
+<div class="hero-left"><div class="hero-icon"><i class="bi bi-person"></i></div><div><h1>Medical profile</h1><p>Your details, conditions and allergies, kept in one place.</p></div></div>
+<div class="hero-right"><button class="btn-dark edit-profile">Edit profile <i class="bi bi-arrow-right"></i></button><i class="bi bi-shield-check hero-heart"></i></div>
+</section>
+
+<section class="stats three-stats">
+<div class="stat"><span>Active condition</span><strong>1</strong><div class="stat-line green-line"></div></div>
+<div class="stat"><span>Allergy on file</span><strong>1</strong><div class="stat-line orange-line"></div></div>
+<div class="stat"><span>Approved people</span><strong>2</strong><div class="stat-line blue-line"></div></div>
+</section>
+
+<section class="profile-grid">
+<div>
+<div class="panel">
+<div class="panel-head"><div><h2>Personal details</h2><p>Used by your care team when reviewing your medications.</p></div></div>
+<div class="detail-row"><span>Full name</span><strong>Mousa Hassan</strong></div>
+<div class="detail-row"><span>Patient ID</span><strong>MG-001</strong></div>
+<div class="detail-row"><span>Date of birth</span><strong>12 March 1991</strong></div>
+<div class="detail-row"><span>Phone</span><strong>+20 100 000 0000</strong></div>
+<div class="detail-row"><span>Email</span><strong>mousa.hassan@example.com</strong></div>
+<div class="detail-row"><span>Blood type</span><strong>O+</strong></div>
+<button class="btn-outline edit-profile">Edit details</button>
+</div>
+<div class="panel">
+<div class="panel-head"><div><h2>Privacy and access</h2><p>Only approved people can access your information.</p></div></div>
+<div class="detail-row"><span>Approved people</span><strong>2</strong></div>
+<div class="detail-row"><span>Caregiver access</span><strong class="green-text">On</strong></div>
+<div class="detail-row"><span>Last sign-in</span><strong>Today at 7:52 AM</strong></div>
+<button class="btn-outline">Manage access</button>
+</div>
+</div>
+
+<div>
+<div class="panel">
+<div class="panel-head"><div><h2>Conditions and allergies</h2><p>What your care team should know.</p></div></div>
+<div class="condition"><span class="round-icon mint"><i class="bi bi-heart-pulse"></i></span><div class="grow"><strong>Hypertension</strong><p>Ongoing condition · recorded 4 Nov</p></div><span class="status success">Ongoing</span></div>
+<div class="condition"><span class="round-icon yellow"><i class="bi bi-exclamation-triangle"></i></span><div class="grow"><strong>Penicillin</strong><p>Allergy · severe reaction</p></div><span class="status warning">Severe</span></div>
+<div class="condition"><span class="round-icon blue"><i class="bi bi-person"></i></span><div class="grow"><strong>Zohour Essa</strong><p>Emergency contact · caregiver</p></div><button class="btn-outline">Call</button></div>
+</div>
+<div class="notice"><i class="bi bi-shield-check"></i><div><strong>Only approved people see this</strong><p>Your caregiver sees doses, not the full record.</p></div></div>
+<div class="panel">
+<div class="panel-head"><div><h2>Reminders</h2><p>Choose what MediGuard nudges you about.</p></div></div>
+<div class="detail-row"><span>Dose reminders</span><input type="checkbox" checked></div>
+<div class="detail-row"><span>Missed dose alerts</span><input type="checkbox" checked></div>
+<div class="detail-row"><span>Weekly summary</span><input type="checkbox"></div>
+</div>
+</div>
+</section>
+</main>
+</div>
+<script src="patient app.js"></script>
+</body>
+</html>
